@@ -21,3 +21,9 @@ Privacy and Law/
 ├── Blog1.md   what I learnt, how my view changed, what I would do differently
 └── Blog2.md   same structure for the next reflection
 ```
+```
+Information Security Management/
+├── README.md    what each document covers and who it is for
+├── Blog1.md   what I learnt, how my view changed, what I would do differently
+└── Blog2.md   same structure for the next reflection
+```
