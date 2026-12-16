@@ -2,4 +2,4 @@
 My cyber security learning for hacking and experience the digital world.
 
 
-Kiruthika Babu [LinkedIn](https://www.linkedin.com/in/kiruthika-babu-111477420?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+Kiruthika Babu | [LinkedIn](https://www.linkedin.com/in/kiruthika-babu-111477420?utm_source=share_via&utm_content=profile&utm_medium=member_android) | [Email Me](mailto:kiruthikaa15@gmail.com) |
