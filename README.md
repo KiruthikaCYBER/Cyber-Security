@@ -11,8 +11,8 @@ Kiruthika Babu | [LinkedIn](https://www.linkedin.com/in/kiruthika-babu-111477420
 ## Modules
 | # | Folder | Module | Type |
 |---|--------|--------|------|
-| 1 | [Privacy and Law](Privacy-and-Law) | Privacy and Law | Core |
-| 2 | [Information Security Management](Information-Security-Management) | Information Security Management | Core |
+| 1 | [Privacy-and-CyberLaw](Privacy-and-Law) | Privacy and Law | Core |
+| 2 | [Information-Security-Management](Information-Security-Management) | Information Security Management | Core |
 
 ## Folder Structure
 ```
